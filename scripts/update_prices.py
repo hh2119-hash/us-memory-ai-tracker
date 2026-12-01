@@ -184,15 +184,56 @@ def fetch_fundamentals(symbol):
     return out
 
 
-def fetch_one(symbol: str):
-    t = yf.Ticker(symbol)
-    hist = t.history(period="1y", interval="1d", auto_adjust=False)
-    if hist.empty:
-        return None
+def chart_closes(symbol: str):
+    """直接讀 Yahoo v8 chart API（與 Yahoo 網頁相同的資料源）取得近一年日收盤。
 
-    closes = hist["Close"]
-    closes = fill_last_close(t, symbol, closes)  # Yahoo 偶爾最後一根日 K 收盤為空值，用官方收盤價補上
-    closes = closes.dropna()
+    2026-12-01 發現 yfinance 的 history() 在 SNDK 8:1 分割後漏掉 11/20~11/27 四個交易日，
+    導致儀表板 SNDK 當日/5日/10日/20日報酬全錯；因此改以 chart API 為主、yfinance 為備援。
+    最後一根收盤若為 null，且 regularMarketTime 已過該市場收盤時間，用 regularMarketPrice 補上。"""
+    import pandas as pd
+    import requests
+
+    for host in ("query1", "query2"):
+        try:
+            r = requests.get(
+                f"https://{host}.finance.yahoo.com/v8/finance/chart/{symbol}",
+                params={"range": "1y", "interval": "1d"},
+                headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+            r.raise_for_status()
+            res = r.json()["chart"]["result"][0]
+            meta = res.get("meta", {})
+            tz = ZoneInfo(meta.get("exchangeTimezoneName") or market_for(symbol)[0])
+            ts = res.get("timestamp") or []
+            cl = res["indicators"]["quote"][0].get("close") or []
+            idx = [datetime.fromtimestamp(x, tz) for x in ts]
+            closes = pd.Series([float("nan") if v is None else float(v) for v in cl], index=pd.DatetimeIndex(idx))
+            if len(closes) and closes.iloc[-1] != closes.iloc[-1]:
+                rmp, rmt = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+                if rmp and rmt:
+                    _, ch, cm = market_for(symbol)
+                    rmt_dt = datetime.fromtimestamp(rmt, tz)
+                    if rmt_dt.date() == idx[-1].date() and (rmt_dt.hour, rmt_dt.minute) >= (ch, cm):
+                        closes.iloc[-1] = float(rmp)
+                        print(f"  FIX {symbol}: last bar close was null -> {rmp}")
+            closes = closes.dropna()
+            if len(closes) > 100:
+                return closes
+        except Exception as e:  # noqa: BLE001
+            print(f"  chart {host} {symbol}: {e}")
+    return None
+
+
+def fetch_one(symbol: str):
+    closes = chart_closes(symbol)
+    if closes is None:
+        print(f"  {symbol}: chart API 失敗，改用 yfinance")
+        t = yf.Ticker(symbol)
+        hist = t.history(period="1y", interval="1d", auto_adjust=False)
+        if hist.empty:
+            return None
+        closes = hist["Close"]
+        closes = fill_last_close(t, symbol, closes)  # Yahoo 偶爾最後一根日 K 收盤為空值，用官方收盤價補上
+        closes = closes.dropna()
     closes = drop_in_progress(symbol, closes)  # 只保留已收盤價，剔除盤中未收盤 K 棒
     if len(closes) == 0:
         return None
