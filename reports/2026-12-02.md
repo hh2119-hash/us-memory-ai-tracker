@@ -3,7 +3,7 @@
 執行時間：台灣時間 08:00（涵蓋 12/1 美股交易日、盤後財報與 12/2 亞股盤前）
 
 今日主要參考來源：Yahoo Finance（收盤價、盤後價、市場直播）、StockAnalysis（收盤價交叉驗證）、Benzinga、Motley Fool、TipRanks、Investing.com、Stock Titan、Unusual Whales（引述 AP、NYT、Bloomberg）、Seoul Economic Daily、Bloomberg（標題與摘要）、Counterpoint Research（經 Benzinga 轉載）。Reuters 網域搜尋今日被代理拒絕，WSJ、MarketWatch 查無可引用的新內容，只能用轉載；ForexFactory、FinancialJuice 本次查無可引用頁面，總經資訊以 Yahoo Finance 直播與 AP 轉載補充。
-收盤價核對：MU $731.58（+5.96%）、SNDK $93.87（+4.50%）— Yahoo 與 StockAnalysis 一致（12/1 收盤）；儀表板 prices.json 美股仍停在 11/30（MU $690.46、SNDK $89.83），韓、日股已到 12/1。內建瀏覽器未登入 GitHub、無法按「Run workflow」重跑，詳見文末結語。
+收盤價核對：MU $731.58（+5.96%）、SNDK $93.87（+4.50%）— Yahoo 與 StockAnalysis 一致（12/1 收盤）；儀表板 prices.json 原本停在 11/30，已手動重跑 Actions「Daily price update」，12/1 收盤已同步（MU $731.58、SNDK $93.87）。
 
 ## 1. 今日重點摘要
 
