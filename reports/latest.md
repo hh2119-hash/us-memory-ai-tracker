@@ -3,7 +3,7 @@
 執行時間：台灣時間 08:00（涵蓋 12/2 美股交易日、盤後與 12/3 亞股開盤前）
 
 今日主要參考來源：Yahoo Finance（收盤價、AlphaCheck 市場專欄、Stocktwits 轉載）、Nasdaq.com（官方收盤與盤後價）、StockAnalysis（交叉驗證）、Bloomberg（標題）、24/7 Wall St.（引述 Reuters／Bloomberg）、Motley Fool、Zacks、Parameter、Gotrade、XenoSpectrum、DigitalToday、Herald Business、Seoul Economic Daily、FN News、TraderFactor、Univest、Wisevoter（引述 TrendForce）。Reuters 網域搜尋與 WSJ/MarketWatch 網域搜尋今日被代理拒絕，只能用轉載；ForexFactory 頁面無法讀取、FinancialJuice 只有登入頁，總經資訊以 TraderFactor、Univest 補充。
-收盤價核對：MU $719.51（−1.65%）、SNDK $90.07（−4.05%）— Yahoo 與 Nasdaq 官方收盤一致；SNDK 與 StockAnalysis 也一致，但 StockAnalysis 的 MU 列為 $729.42（−0.30%），和 Yahoo、Nasdaq 相差 1.4%，判定為 StockAnalysis 資料異常，以 Nasdaq 官方收盤 $719.51 為準。儀表板 prices.json 原本停在 12/1，已手動重跑 Actions「Daily price update」，12/2 收盤已同步（MU $719.51、SNDK $90.07）；但 SNDK 歷史序列缺少 11/20~12/1 共 8 個交易日，導致儀表板 SNDK 1 日漲跌顯示 −4.58%（正確為 −4.05%），5 日漲跌也失真，需修正資料抓取程式。
+收盤價核對：MU $719.51（−1.65%）、SNDK $90.07（−4.05%）— Yahoo 與 Nasdaq 官方收盤一致；SNDK 與 StockAnalysis 也一致，但 StockAnalysis 的 MU 列為 $729.42（−0.30%），和 Yahoo、Nasdaq 相差 1.4%，判定為 StockAnalysis 資料異常，以 Nasdaq 官方收盤 $719.51 為準。儀表板 prices.json 原本停在 12/1，已手動重跑 Actions「Daily price update」，12/2 收盤已同步（MU $719.51、SNDK $90.07）。第一次重跑後 SNDK 歷史序列漏掉 11/20~12/1 共 8 個交易日（1 日漲跌誤顯示 −4.58%），再重跑一次後已補齊，SNDK 1 日漲跌正確顯示 −4.05%。
 
 ## 1. 今日重點摘要
 
