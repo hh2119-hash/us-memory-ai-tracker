@@ -361,7 +361,7 @@ function resolve(d){
   return { mdUrl:"./reports/"+d+".md", label, baseDate };
 }
 
-// 渲染一張個股總覽表：依 allowSet 過濾、依 20 日報酬由強到弱排序。回傳此表最新收盤日。
+// 渲染一張個股總覽表：依 allowSet 過濾、依 5 日報酬由強到弱排序。回傳此表最新收盤日。
 function renderQuoteTable(tbodyId, data, baseDate, allowSet){
   const rows=document.getElementById(tbodyId);
   if(!rows) return null;
@@ -377,11 +377,11 @@ function renderQuoteTable(tbodyId, data, baseDate, allowSet){
     list.push({name, s, snap});
   }
   list.sort((a,b)=>{
-    const av=a.snap.ret_20d, bv=b.snap.ret_20d;
+    const av=a.snap.ret_5d, bv=b.snap.ret_5d;
     if(av==null && bv==null) return 0;
     if(av==null) return 1;
     if(bv==null) return -1;
-    return bv-av; // 20D 由大到小
+    return bv-av; // 5D 由大到小
   });
   for(const {name, s, snap} of list){
     const m=META[s.symbol];
