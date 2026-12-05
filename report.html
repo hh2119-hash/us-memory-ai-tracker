@@ -81,7 +81,14 @@
   .badge-foundry { background: #e9f6ec; color: #2b8a3e; } /* 晶圓代工 */
   .badge-osat    { background: #f4ede5; color: #9c6644; } /* 封測/CoWoS */
   .badge-net     { background: #e7f5ff; color: #1971c2; } /* 網路/軟體/雲端 */
-  .badge-consumer{ background: #ffe8cc; color: #e8590c; } /* 消費電子/電動車 */
+  .badge-consumer{ background: #ffe8cc; color: #e8590c; } /* 消費電子 */
+  .badge-ai      { background: #e3fafc; color: #0b7285; } /* AI 模型 */
+  /* Mag 7：每個類別各自一色 */
+  .badge-soft    { background: #e6fcf5; color: #087f5b; } /* 軟體/雲端 */
+  .badge-ecom    { background: #fff9db; color: #a87b00; } /* 電商/雲端 */
+  .badge-social  { background: #fff0f6; color: #c2255c; } /* 社群/AI */
+  .badge-gpu     { background: #f4fce3; color: #5c940d; } /* GPU/加速器 */
+  .badge-ev      { background: #fff5f5; color: #e03131; } /* 電動車/AI */
   table.quote td.mcap { color: var(--muted); }
   .fpe-cheap { color: #1a7f37; font-weight: 700; }
   .fpe-mid { color: var(--text); }
@@ -213,10 +220,11 @@
       <span><span class="badge badge-server">AI 伺服器</span></span>
       <span><span class="badge badge-foundry">晶圓代工</span></span>
       <span><span class="badge badge-osat">封測/CoWoS</span></span>
+      <span><span class="badge badge-ai">AI 模型</span></span>
       <span>&nbsp;|&nbsp;</span>
       <span><span class="swatch" style="background:#1a7f37"></span>Fwd P/E 偏低（&lt;15）</span>
       <span><span class="swatch" style="background:#cf222e"></span>Fwd P/E 偏高（&gt;40）</span>
-      <span>市值與今年淨利皆以美元計（約 2026-06-03，亞股按即時匯率換算）；今年淨利＝2026 年已公布季度淨利累計，各公司會計年度不同，故標註截止月日（如「至 3/31」）；Fwd P/E 為靜態參考；股價與報酬率為該報告對應交易日之收盤計算。</span>
+      <span>市值與今年淨利皆以美元計（約 2026-06-03，亞股按即時匯率換算）；今年淨利＝2026 年已公布季度淨利累計，各公司會計年度不同，故標註截止月日（如「至 3/31」）；Fwd P/E 為靜態參考；股價與報酬率為該報告對應交易日之收盤計算；ANT（Anthropic）於 2026-11-19 上市，YTD 為上市首日收盤以來，上市未滿 20 日的期間報酬顯示「—」。</span>
     </div>
     <div id="ovSummary" style="display:none"></div>
   </section>
@@ -236,6 +244,13 @@
       </table>
     </div>
     <div class="legend">
+      <span><span class="badge badge-consumer">消費電子</span></span>
+      <span><span class="badge badge-soft">軟體/雲端</span></span>
+      <span><span class="badge badge-net">網路/雲端</span></span>
+      <span><span class="badge badge-ecom">電商/雲端</span></span>
+      <span><span class="badge badge-social">社群/AI</span></span>
+      <span><span class="badge badge-gpu">GPU/加速器</span></span>
+      <span><span class="badge badge-ev">電動車/AI</span></span>
       <span>Apple、Microsoft、Alphabet、Amazon、Meta、NVIDIA、Tesla 七大科技巨頭，其 AI 資本支出為記憶體與 AI 伺服器需求的最上游驅動。</span>
       <span>市值與今年淨利皆以美元計（每日自動更新，亞股按即時匯率換算）；Fwd P/E 為靜態參考；股價與報酬率為該報告對應交易日之收盤計算。</span>
     </div>
@@ -263,31 +278,32 @@ const META = {
   "AMD":{cat:"CPU/GPU",badge:"badge-cpu",mcap:"8,504億",fpe:69,ni:"13.8億",niAsOf:"3/31"},
   "INTC":{cat:"CPU/晶圓",badge:"badge-cpu",mcap:"5,425億",fpe:103,ni:"-37.3億",niAsOf:"3/31"},
   "AVGO":{cat:"AI ASIC",badge:"badge-logic",mcap:"2.28兆",fpe:31,ni:"73.5億",niAsOf:"1/31"},
-  "NVDA":{cat:"GPU/加速器",badge:"badge-logic",mcap:"5.40兆",fpe:36,ni:"1,013億",niAsOf:"4/30"},
+  "NVDA":{cat:"GPU/加速器",badge:"badge-gpu",mcap:"5.40兆",fpe:36,ni:"1,013億",niAsOf:"4/30"},
   "TSM":{cat:"晶圓代工",badge:"badge-foundry",mcap:"2.32兆",fpe:22,ni:"182億",niAsOf:"3/31"},
   "ASX":{cat:"封測/CoWoS",badge:"badge-osat",mcap:"861億",fpe:null,ni:"4.5億",niAsOf:"3/31"},
   "285A.T":{cat:"NAND",badge:"badge-mem",mcap:"2,713億",fpe:10,ni:"25.5億",niAsOf:"3/31"},
   "005930.KS":{cat:"DRAM/HBM/NAND",badge:"badge-mem",mcap:"1.56兆",fpe:7.3,ni:"308億",niAsOf:"3/31"},
   "000660.KS":{cat:"DRAM/HBM/NAND",badge:"badge-mem",mcap:"1.10兆",fpe:7.7,ni:"264億",niAsOf:"3/31"},
+  "ANT":{cat:"AI 模型",badge:"badge-ai",mcap:null,fpe:null,ni:null,niAsOf:null},
   // Mag 7 科技巨頭（市值/淨利優先用 prices.json 動態值；fpe 為靜態參考）
   "AAPL":{cat:"消費電子",badge:"badge-consumer",mcap:"4.10兆",fpe:28,ni:null,niAsOf:null},
-  "MSFT":{cat:"軟體/雲端",badge:"badge-net",mcap:"2.97兆",fpe:30,ni:null,niAsOf:null},
+  "MSFT":{cat:"軟體/雲端",badge:"badge-soft",mcap:"2.97兆",fpe:30,ni:null,niAsOf:null},
   "GOOGL":{cat:"網路/雲端",badge:"badge-net",mcap:"2.40兆",fpe:21,ni:null,niAsOf:null},
-  "AMZN":{cat:"電商/雲端",badge:"badge-net",mcap:"2.30兆",fpe:30,ni:null,niAsOf:null},
-  "META":{cat:"社群/AI",badge:"badge-net",mcap:"1.50兆",fpe:22,ni:null,niAsOf:null},
-  "TSLA":{cat:"電動車/AI",badge:"badge-consumer",mcap:"1.30兆",fpe:90,ni:null,niAsOf:null}
+  "AMZN":{cat:"電商/雲端",badge:"badge-ecom",mcap:"2.30兆",fpe:30,ni:null,niAsOf:null},
+  "META":{cat:"社群/AI",badge:"badge-social",mcap:"1.50兆",fpe:22,ni:null,niAsOf:null},
+  "TSLA":{cat:"電動車/AI",badge:"badge-ev",mcap:"1.30兆",fpe:90,ni:null,niAsOf:null}
 };
 // 顯示名稱：英文（代號/公司名）在前，中文在後
 const NAME = {
   "MU":"MU 美光", "SNDK":"SNDK 晟碟", "DELL":"DELL 戴爾", "ARM":"ARM 安謀",
   "MRVL":"MRVL 邁威爾", "AMD":"AMD 超微", "INTC":"INTC 英特爾", "AVGO":"AVGO 博通",
   "NVDA":"NVDA 輝達", "TSM":"TSM 台積電", "ASX":"ASX 日月光",
-  "285A.T":"Kioxia 鎧俠", "005930.KS":"Samsung 三星", "000660.KS":"SK Hynix 海力士",
+  "285A.T":"Kioxia 鎧俠", "005930.KS":"Samsung 三星", "000660.KS":"SK Hynix 海力士", "ANT":"ANT Anthropic",
   "AAPL":"AAPL 蘋果", "MSFT":"MSFT 微軟", "GOOGL":"GOOGL 谷歌",
   "AMZN":"AMZN 亞馬遜", "META":"META Meta", "TSLA":"TSLA 特斯拉"
 };
 // 主表（記憶體/AI 硬體核心清單）與 Mag 7 科技巨頭分組顯示
-const CORE_SET = new Set(["MU","SNDK","DELL","ARM","MRVL","AMD","INTC","AVGO","TSM","ASX","285A.T","005930.KS","000660.KS"]);
+const CORE_SET = new Set(["MU","SNDK","DELL","ARM","MRVL","AMD","INTC","AVGO","TSM","ASX","285A.T","005930.KS","000660.KS","ANT"]);
 const MAG7_SET = new Set(["AAPL","MSFT","GOOGL","AMZN","META","NVDA","TSLA"]);
 function fmtPrice(v){ return (v==null)?"—":Number(v).toLocaleString(undefined,{maximumFractionDigits:2}); }
 function pctCell(v){ if(v==null) return '<td class="flat">—</td>'; const c=v>0?"up":(v<0?"down":"flat"); return `<td class="${c}">${v>0?"+":""}${v}%</td>`; }
@@ -320,7 +336,7 @@ function snapshotAsOf(stock, dateStr){
   // 報告於台灣 D 日產出，涵蓋的是「前一個美股交易日」收盤，故取嚴格早於 D 的最後一筆
   let idx=-1;
   for(let i=0;i<ds.length;i++){ if(ds[i]<dateStr) idx=i; else break; }
-  if(idx<0) idx=0; // 若該日早於序列起點，退而用最早一筆
+  if(idx<0){ if(ds.length<200) return null; idx=0; } // 新上市股（如 ANT）在上市前的報告不顯示；其餘退而用最早一筆
   const last=cs[idx];
   const back=(n)=> (idx-n>=0 && cs[idx-n]) ? +(((last-cs[idx-n])/cs[idx-n])*100).toFixed(2) : null;
   const yr=ds[idx].slice(0,4);
