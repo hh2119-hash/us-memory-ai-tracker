@@ -89,6 +89,7 @@ TICKERS = {
     "Kioxia (285A.T)": "285A.T",
     "Samsung (005930.KS)": "005930.KS",
     "SK Hynix (000660.KS)": "000660.KS",
+    "Anthropic (ANT)": "ANT",  # 2026-11-19 上市，歷史不足一年
     # Mag 7 科技巨頭（NVDA 已列於上方）
     "Apple (AAPL)": "AAPL",
     "Microsoft (MSFT)": "MSFT",
@@ -216,7 +217,10 @@ def chart_closes(symbol: str):
                         closes.iloc[-1] = float(rmp)
                         print(f"  FIX {symbol}: last bar close was null -> {rmp}")
             closes = closes.dropna()
-            if len(closes) > 100:
+            # 一般要求 >100 根以排除殘缺資料；新上市股（firstTradeDate 在一年內，如 ANT）則接受較短序列
+            ftd = meta.get("firstTradeDate") or 0
+            recent_ipo = ftd and ftd > datetime.now(timezone.utc).timestamp() - 370 * 86400
+            if len(closes) > 100 or (recent_ipo and len(closes) > 0):
                 return closes
         except Exception as e:  # noqa: BLE001
             print(f"  chart {host} {symbol}: {e}")
