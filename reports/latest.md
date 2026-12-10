@@ -3,7 +3,7 @@
 執行時間：台灣時間 08:00（涵蓋 12/9 週三美股交易日與盤後、12/9 亞股收盤；韓股／台股 12/10 尚未開盤）
 
 今日主要參考來源：Yahoo Finance（官方收盤價與盤後 API）、StockAnalysis（收盤交叉驗證、Fed／NVDA 新聞）、Motley Fool、Chip Dispatch、OnInvest、Al Jazeera、Business Upturn、Yahoo Finance 新聞（NVDA 10-Q）、Stocktwits、Bloomberg（標題與摘要，內文受付費牆／robots 限制）、TrendForce（經 I-Connect007／FourWeekMBA）、Morningstar（Dow Jones，Kioxia）、SCMP（YMTC）、TIKR（OpenAI 營收／Arm）、The Star（Marvell）、Trading Economics（週曆）、24/7 Wall St.、Unusual Whales。Reuters／WSJ／MarketWatch 網域限定搜尋今日仍被代理拒絕（HTTP 400），只能取得一般搜尋結果；ForexFactory／FinancialJuice 未取得可用頁面，總經事件改以 Trading Economics、Al Jazeera、Business Upturn 補充。
-收盤價核對：MU $739.08（+11.11%）、SNDK $93.42（+4.26%）— Yahoo 與 StockAnalysis 12/9 收盤完全一致；儀表板 prices.json 仍停在 12/8（最後更新 2026-12-08 22:52 UTC），已於 Actions 手動重跑「Daily price update」，結果見文末結語。
+收盤價核對：MU $739.08（+11.11%）、SNDK $93.42（+4.26%）— Yahoo 與 StockAnalysis 12/9 收盤完全一致；儀表板 prices.json 原停在 12/8（最後更新 2026-12-08 22:52 UTC），已於 Actions 手動重跑「Daily price update」，重跑後已同步至 12/9 收盤（MU $739.08、SNDK $93.42，與 Yahoo 一致）。
 
 ## 1. 今日重點摘要
 
