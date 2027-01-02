@@ -1,285 +1,287 @@
 # 美股記憶體 / AI 硬體 / Mag 7 追蹤報告
-日期：2027-01-01
+日期：2027-01-02
 執行時間：台灣時間 08:00
 
-今日主要參考來源：TrendForce、Yahoo Finance、StockAnalysis、FinancialJuice、ForexFactory、TheStreet Pro、Motley Fool、美聯社（AP）、Reuters（經 WHTC 轉載）、Nasdaq.com（僅搜尋摘要）、Invezz、Tickeron、TipRanks、24/7 Wall St.、GuruFocus、Benzinga、鉅亨網、Yahoo 股市、ETtoday、財訊、科技新報、電子新聞（韓）、XenoSpectrum。Reuters、WSJ、MarketWatch 的網域專門查詢本次失敗；Bloomberg 網域查詢沒有 12/31 的新文章。
+今日主要參考來源：美聯社（AP）、華盛頓郵報、Axios、The Hill、中央社、聯合新聞網、鉅亨網、VLSI Korea、首爾經濟、韓國經濟新聞、TrendForce（經轉載）、Yahoo Finance、StockAnalysis、Motley Fool、FinanceFeeds、24/7 Wall St.、S&P Global、FinancialJuice、ForexFactory、Zacks。Reuters、WSJ、MarketWatch 的網域專門查詢本次失敗，僅能取得其他媒體的轉述；Bloomberg 網域查詢沒有 1/1 的新文章。
 
-收盤價核對：MU $680.03（-2.61%）、SNDK $83.77（-2.08%）— Yahoo 與 StockAnalysis 一致；儀表板 prices.json 原停在 12/30，已重跑更新並同步到 12/31。
+收盤價核對：MU $680.03（-2.61%）、SNDK $83.77（-2.08%）— Yahoo 與 StockAnalysis 一致；儀表板 prices.json 已同步到 12/31。
 
-本期涵蓋 12/31（四）至 1/1（五）上午。美股除另有註明外都是 **12/31 收盤**，也是 2026 年最後一個交易日。1/1 美、日、韓、台股市休市；韓國與日本在 12/30 已封關，所以 Kioxia、Samsung、SK Hynix 的股價與上一期相同。
+本期涵蓋 1/1（五）至 1/2（六）上午。1/1 美、日、韓、台股市休市，所以**美股股價仍是 12/31 收盤，與上一期相同**。下一個交易日是 1/4（一）。
+
+更正上一期三處：MU 2026 年全年漲幅應為約 138%（原寫 115%）；MU 12/31 盤中低點應為 $672.47（原寫 $674.70）；中美休戰已在 12/23 宣布延長到 7/10，原本只寫「1/10 稀土暫緩措施到期」並不完整。
 
 ## 1. 今日重點摘要
 
-- **MU 收 $680.03（-2.61%），連跌九天**：這是 2015 年 11 月以來最長連跌，九天累計跌約 21%，並跌破 11/30 收盤 $690.46。全年仍漲約 115%。
-- **DDR5 合約價九個月來首次下跌**：16Gb 顆粒 12 月均價由 $51 降到 $46（-9.8%）。
-- **TrendForce 再下修 PC DRAM 預估**：1Q27 由季增 3–8% 改為 0–5%，並提示仍有下行風險。
-- **NAND 合約價兩個月跌 20.8%**：128Gb MLC 由 10 月 $30.61 降到 12 月 $24.25。
-- **SNDK 收 $83.77（-2.08%）**：已接近 12/15 收盤低點 $82.25。
-- **韓廠中國設備許可到期，未見續發**：截至 12/31 的報導都沒有 2027 年核准消息，之後恐須逐案申請。
-- **美國晶片出口管制法 1/1 生效**：限制先進 AI 晶片與設備輸往中國，北京可能反制。
-- **美股連四跌收官**：S&P 500 跌 0.90%、Nasdaq 跌 0.96%、費半跌 1.60%。S&P 500 全年仍漲 6.1%，是 2022 年以來最弱。
-- **油價與殖利率同時跳升**：布蘭特油價漲逾 7% 到約 $90，10 年期殖利率升到 5.2%。
-- **NVDA 收 $134.85（-1.33%）**：市場仍在消化新加坡 Megaspeed 案與訂單取消傳聞。
+- **美國與以色列重新空襲伊朗**：川普在美東時間 1/1 傍晚證實，伊朗已發射飛彈反擊。這是停火數月後首次重啟大規模作戰。
+- **市場完全還沒反映**：空襲發生在休市期間。油價與股指期貨要到台灣時間 1/4 清晨才恢復交易，週一開盤跳空風險明顯升高。
+- **韓廠有前例可參考**：今年 2 月底開戰後到 3/9，Samsung 與 SK hynix 股價各跌約兩成。
+- **韓國 12 月晶片出口 $744.5 億，年增 258.5%**：首次單月突破 $700 億，占總出口 52.7%。
+- **美國晶片出口管制法 1/1 上路**：中國商務部說會在「適當時候」公布反制，目前沒有具體措施。
+- **SNDK 確認 1/28 公布財報**：這是公司 12/31 盤後的正式公告。
+- **台積電傳第一季先進製程漲價 5–10%**：學者認為對 AI 需求影響很小，壓力在手機晶片廠。
+- **NVIDIA 傳投資約 $68 億幫三星電機擴產 AI 基板**：顯示載板仍是供應瓶頸。
+- **記憶體報價沒有新數據**：最新仍是 DDR5 顆粒 12 月合約價跌 9.8%、128Gb MLC NAND 跌 13.9%。
 
 ## 2. 個股最新消息
 
 ### SNDK / SanDisk
-- 最新消息：公司沒有新公告。壓力來自 12 月 NAND 合約價續跌。
-- 股價：**12/31 收盤 $83.77（-2.08%）**，盤中約 $82.9–$86.57，成交量約 6,900 萬股，與前一天相近。
+- 最新消息：公司公告 1/28 下午 1:30（美西時間）舉行財年第二季法說會（[SanDisk 新聞稿](https://investor.sandisk.com/news-events/news-releases)，12/31）。
+- 股價：**12/31 收盤 $83.77（-2.08%）**，盤中 $82.88–$86.57。1/1 休市。
 - 重要新聞摘要：
-  - [HWBusters，引述 TrendForce／韓聯社](https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/)（12/31）：512Gb TLC 晶圓現貨由 10/19 的 $18.59 跌到 12/21 的 $9.24，兩個月腰斬。買方縮手，通路商為了現金出清庫存。
-  - [24/7 Wall St.](https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/)（12/31）：預估本益比只有約 3 倍，該站模型目標價 $131。這是媒體模型，不是券商目標價。
-  - [Motley Fool](https://www.fool.com/investing/2026/12/31/sandisk-soared-this-year-before-dropping-70-heres-why-it-could-start-climbing-again-in-2027/)（12/31）：股價從高點跌約 70% 後，以循環中段的獲利衡量，評價大致合理。
-- 解讀：128Gb MLC 主要用於記憶卡與隨身碟，不能直接代表 SNDK 的產品組合。但 TLC 晶圓現貨腰斬，會壓低 SNDK 沒有長約價格下限的那一半出貨量。
-- 對股價可能影響：短線偏空。$82.25 是眼前支撐，跌破後下一個參考是 11/25 收盤 $73.6；20 日均線約 $90 是壓力。
-- 觀察重點：約 1/28 的財報、企業級 SSD 報價能否持平。
+  - [Motley Fool](https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/)（1/1）：有最低價保障的合約金額 $889 億，半年內增加一倍以上。未來 12 個月約認列 $178 億，相當於目前年化營收的 36%。
+  - 同一報導：即使全部以最低價出貨，公司仍預期毛利率約 80%。
+- 解讀：合約保障是真的，但只涵蓋本財年約一半出貨量。另一半直接面對現貨與合約跌價，這正是市場給它約 3 倍預估本益比的原因。
+- 對股價可能影響：短線偏空。$82.25（12/15 收盤）是眼前支撐，若週一因戰事跳空跌破，下一個參考是 11/25 收盤 $73.6。20 日均線約 $90 是壓力。
+- 觀察重點：1/28 財報對 3 月季的指引、企業級 SSD 報價。
 
 ### MU / Micron
-- 最新消息：連跌第九天。公司沒有新公告，跌勢來自報價、中國競爭與總經壓力。
-- 股價：**12/31 收盤 $680.03（-2.61%）**，盤中約 $674.70–$698.00，成交量約 2,650 萬股，比前一天多約 5%；盤後約 $676。
+- 最新消息：沒有新公告。2027 年 HBM 新價格從 1 月起生效，公司說「明顯高於 2026 年」。
+- 股價：**12/31 收盤 $680.03（-2.61%）**，連跌九天；盤中 $672.47–$698.00，盤後約 $675.6。1/1 休市。
 - 重要新聞摘要：
-  - [Invezz](https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes/)（12/31）：2027 財年約 80% 出貨量已有承諾，2028 財年約一半已簽約，合約待履行金額約 $1,720 億。
-  - 同一報導：J.Gold Associates 認為明年需求沒有大問題，但提醒中國廠可能拿獲利投入高階產品，造成產能過剩。
-  - [Tickeron](https://tickeron.com/blogs/why-is-micron-technology-mu-stock-down-1-43-today-83658/)（12/31）：跌因包括 DRAM 漲幅放緩、CXMT 移出五角大廈名單、SK hynix 擴產、出口新規與油價上漲。
-- 解讀：前幾天的下跌是擔心未來供給。今天 TrendForce 的資料顯示**顆粒合約價已經轉跌**，讓這個擔憂有了實際數字。不過 PC 模組合約價仍持平在 $280，伺服器 DRAM 也仍預估上漲，所以還不能說 DRAM 全面反轉。
-- 對股價可能影響：短線偏空。下一道參考是 12/8 收盤 $665.15（當日低點 $658.35），再下是 11/25 收盤 $601。站回 $698 才算初步止跌；20 日均線約 $747。均線由本報告依 Yahoo 收盤價計算。
-- 觀察重點：1/4 開盤能否終止連跌、1Q27 伺服器 DRAM 合約價、中國反制是否波及 Micron。
+  - [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html)（1/1）：執行長在 12/17 法說會表示，2027 年 HBM 已售完，價格與數量都已敲定。
+  - [FinanceFeeds](https://financefeeds.com/micron-mu-stock-680-friday-nine-day-slide-bull-760-bear-665/)（1/1）：九天由 $859.81 跌到 $680.03，跌幅 20.9%，主因是擔心循環見頂，12/31 當天找不到 Micron 自身的利空。
+  - [Motley Fool](https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/)（1/1）：合約金額 $1,720 億，但未來 12 個月認列約 $430 億，只占年化營收 16%。本財年剩餘出貨量逾八成有合約，不過並非全部設有最低價。
+- 解讀：HBM 漲價能支撐獲利，但消息已公開，股價現在看的是一般型 DRAM。「逾八成有合約」不等於價格有保障，這是判斷下檔風險時要留意的差別。
+- 對股價可能影響：短線偏空且波動會放大。$665（12/8 收盤）是第一道參考，再下是 $601（11/25 收盤）；站回 $698 才算初步止跌。Micron 在美國有產能，中東供應風險相對低於韓廠，但大盤避險時仍可能同步下跌。
+- 觀察重點：1/4 開盤、中國反制是否點名 Micron、1Q27 伺服器 DRAM 合約價。
 
 ### DELL / Dell
 - 最新消息：今日暫無重大更新。
-- 股價：**12/31 收盤 $357.60（-0.49%）**，盤中 $353.28–$363.90，跌幅小於大盤。
+- 股價：**12/31 收盤 $357.60（-0.49%）**。1/1 休市。
 - 重要新聞摘要：
-  - [Zacks](https://www.zacks.com/stock/news/3053497/why-dell-technologies-dell-is-a-top-momentum-stock-for-the-long-term)（12/31）：維持最高評等 Strong Buy，近四週股價上漲約 0.6%。
-  - [NewsLantern 引述 Fortune](https://newslantern.com/news/31450/2026-12-30/singapore-files-criminal-charges-against-megaspeed-over-nvidia-chips)（12/30）：新加坡 Megaspeed 案涉及 576 台伺服器，其中 512 台是 Dell 產品。被起訴的是 Megaspeed，報導沒有指控 Dell。
-- 解讀：Dell 近期比晶片股抗跌，主因是 AI 伺服器在手訂單明確。DDR5 顆粒跌價若延續，有助減輕成本壓力，但模組價格還沒有反映。
-- 對股價可能影響：短線中性。50 日均線約 $361 仍是壓力，20 日均線約 $344 是支撐。
-- 觀察重點：2 月下旬財報、庫存去化、伺服器流向的法規查核。
+  - [TradingKey／HK MoneyClub](https://www.hkmoneyclub.com/en/2027/01/01/dell-is-the-best-performing-ai-server-stock-in-2026-can-it-continue-to-lead-in-2027/)（1/1）：2026 年漲近兩倍，領先 HPE 與 Super Micro。上季 AI 伺服器營收 $220 億，年增 291%。
+  - [BigGo Finance](https://finance.biggo.com/news/567be974-d7e3-4540-98ea-1140ffe9f684)（12 月下旬）：本季 AI 伺服器營收指引約 $235 億；能否拿到足夠零組件是關鍵。分析師平均目標價 $477.88。
+- 解讀：Dell 的問題是能不能出貨，不是有沒有訂單。若戰事推高運費與零組件成本，受影響的是毛利率。
+- 對股價可能影響：短線中性。50 日均線約 $361 是壓力，20 日均線約 $344 是支撐。
+- 觀察重點：2 月下旬財報、零組件供應。
 
 ### ARM / Arm
-- 最新消息：今日暫無重大更新，股價連跌三天。
-- 股價：**12/31 收盤 $171.56（-2.19%）**，盤中 $169.65–$174.82。部分媒體寫收盤 $173.85，與 Yahoo、StockAnalysis 都不符，本報告不採用。
-- 重要新聞摘要：
-  - [Yahoo Finance／TIKR](https://finance.yahoo.com/markets/stocks/articles/arm-63-2026-still-59-172114114.html)（12 月下旬，背景資訊）：放空機構 Hunterbrook 12/3 指控，軟銀每年以約 $8 億的關係人交易支撐 Arm 營收；兩家公司都否認。兩週後 Anthropic 宣布與 Arm 合作。
-- 解讀：殖利率升到 5.2%，對高估值股票特別不利。軟銀持股質押是額外風險：股價越跌，市場越容易擔心擔保品價值。
-- 對股價可能影響：短線中性偏空。收盤已略低於 20 日均線約 $173，50 日均線約 $184 是壓力。
-- 觀察重點：1/14 股東會、軟銀融資消息。
+- 最新消息：今日暫無重大更新。
+- 股價：**12/31 收盤 $171.56（-2.19%）**。1/1 休市；[部分韓媒](https://news.jkn.co.kr/editions/english/post/1220715)把這個價格寫成「1/1 收盤」，日期有誤。
+- 重要新聞摘要：沒有新的公司消息。
+- 解讀：Arm 估值高，對利率最敏感。若油價續漲推升殖利率，它的壓力會大於記憶體股。
+- 對股價可能影響：短線中性偏空。收盤略低於 20 日均線約 $173，50 日均線約 $184 是壓力。
+- 觀察重點：1/14 股東會、軟銀融資動向。
 
 ### MRVL / Marvell
-- 最新消息：沒有新公告。出口管制法生效後，Lumentum 併購案的中國審查更受關注。
-- 股價：**12/31 收盤 $155.54（-1.53%）**，盤中 $153.62–$158.45。
+- 最新消息：沒有新公告。1/8 除息，每股 $0.06。
+- 股價：**12/31 收盤 $155.54（-1.53%）**。1/1 休市。
 - 重要新聞摘要：
-  - [Kalkine](https://kalkine.com/news/dividend/marvell-technology-nasdaqmrvl-pays-usd-006-dividend-with-ex-date-january-8-as-revenue-climbs-52)（12/31）：1/8 除息，每股 $0.06。公司目標在 2027 年底前完成併購，本季營收指引 $39 億，上下 5%。
-  - [Benzinga](https://www.benzinga.com/trading-ideas/movers/26/12/64447471/why-is-marvell-technology-stock-falling-monday-2)（12/28）：上季運往中國的出貨占營收 43%，出口管制收緊可能影響需求。
-- 解讀：運往中國不等於最終客戶在中國，很多是送去組裝。但若北京要挑一個代價較小的反制工具，拖延併購審查是合理選項；這是推論，目前沒有官方消息。
-- 對股價可能影響：短線中性偏弱。收盤已低於 20 日均線約 $158，轉為壓力。
+  - [Zacks](https://www.zacks.com/stock/news/3053791/is-trending-stock-marvell-technology-inc-mrvl-a-buy-now)（1/1）：市場預估本季每股盈餘 $1.48，年增 85%；下一財年 $8.69，年增約一倍。
+- 解讀：獲利預估仍在上修，代表客製化晶片需求沒有轉弱。短線變數是 Lumentum 併購案的中國審查，出口管制法上路後這個風險提高；這是推論，目前沒有官方消息。
+- 對股價可能影響：短線中性偏弱。20 日均線約 $158 是壓力。
 - 觀察重點：中國反制措施、2/9 股東會。
 
 ### NVDA / NVIDIA
-- 最新消息：全年收黑，是 2026 年表現最差的超大型股之一。
-- 股價：**12/31 收盤 $134.85（-1.33%）**，盤中 $133.91–$136.64，成交量約 1.4 億股，比前一天少約一成。2025 年底收在 $185.76（[24/7 Wall St.](https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/)），換算全年跌約 27%。
+- 最新消息：韓媒報導，NVIDIA 擬投資約 $68 億支持三星電機擴建 AI 封裝基板產能，預計 1 月簽約。公司尚未證實。
+- 股價：**12/31 收盤 $134.85（-1.33%）**，2026 年跌逾 27%，是 2022 年以來最差。1/1 休市。
 - 重要新聞摘要：
-  - [Yahoo Finance／Motley Fool](https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html)（12/31）：壓力來自新加坡晶片流向調查、訂單取消報導，以及 Fed 紀錄提到 AI 支出可能縮減。
-  - [StockAnalysis](https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/)（12/28）：新加坡起訴 Megaspeed，涉及 576 台、約 $1.618 億的伺服器。NVIDIA 本身沒有被起訴。
-  - [Cryptonomist](https://en.cryptonomist.ch/2026/12/29/chip-export-controls/)（12/29）：新法禁止把較先進的 Blackwell 晶片賣到中國，並要求核實出貨流向。
-- 解讀：今天沒有新的基本面消息，訂單取消仍只有單一匿名來源。跌幅小於費半，且成交量縮減，賣壓比前一天緩和。
+  - [中央社](https://www.cna.com.tw/news/afe/202701013003.aspx)、[聯合新聞網](https://udn.com/news/story/6811/9973992)（1/1，引述韓國經濟日報）：資金用於世宗與釜山廠，NVIDIA 同時布局韓、日、台三大載板供應商。
+  - [鉅亨網](https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%89%B52022%E5%B9%B4%E4%BE%86%E6%9C%80%E5%B7%AE%E5%B9%B4%E5%BA%A6%E8%A1%A8%E7%8F%BE-%E8%8F%AF%E7%88%BE%E8%A1%97%E7%9C%8B%E5%A5%BD2027%E5%B9%B4%E5%BC%B7%E5%8B%A2%E5%8F%8D%E5%BD%88-042527847.html)（1/1，引述 MarketWatch）：為防堵晶片外流，NVIDIA 將保留交付給區域雲端業者的整機所有權。Baird 認為這會影響營收與毛利率，而市場預估還沒有納入。
+  - [PrimeXBT，引述 Reuters](https://primexbt.com/news/alphabet-expects-to-match-nvidias-ai-chip-production-capacity-in-2027-reuters-reports)（1/1）：Alphabet 預期 2027 年取得的 AI 晶片代工產能與 NVIDIA 相當。
+- 解讀：預付載板產能，代表公司對長期需求有信心。真正要留意的是所有權改制：若營收改為分期認列，第一季財測可能下修，這比 CES 的產品消息更影響股價。
 - 對股價可能影響：短線中性偏弱。收盤剛好守在 20 日均線約 $134.7；跌破的話，下一個參考是 12/16 收盤 $123.28。
-- 觀察重點：1/5 CES 演說、商務部對新法的執行細則。
+- 觀察重點：CES 期間黃仁勳談話、營收認列方式、商務部執行細則。
 
 ### TSM / TSMC
-- 最新消息：台股封關，台積電拖累大盤，但全年仍漲約 39%。
-- 股價：**ADR 12/31 收盤 $339.09（-0.67%）**；台北 2330 收 NT$2,150（-1.15%），盤中 NT$2,135–2,155。
+- 最新消息：傳第一季先進製程漲價 5–10%。這個消息 12 月底已有報導，1/1 是學者補充評論，台積電未證實。
+- 股價：**ADR 12/31 收盤 $339.09（-0.67%）**；台北 2330 收 NT$2,150（-1.15%）。1/1 休市。
 - 重要新聞摘要：
-  - [vocus 盤後整理](https://vocus.cc/article/6b35f43efd897800019f922e)（12/31）：加權指數跌 240.64 點收 38,835.27，台積電約占跌點八成。全年指數漲 34.08%。
-  - [HiStock](https://histock.tw/stock/2330)（12/31）：近五日外資賣超 1,730 張、投信買超 1,952 張，賣壓比 12 月中緩和。
-  - [Chip Dispatch 轉述高盛](https://chipdispatch.com/articles/tsmc-capex-headed-to-99-billion-as-packaging-becomes-bottleneck)（12/31，報告日期 12/4）：估 2027 年資本支出 $800 億、2028 年 $990 億；目標價 NT$3,500、ADR $700。
-- 解讀：高盛看好長期，但同一篇也列出風險：野村估 2028 年 AI 伺服器只成長 3%，而先進封裝產能可能超過已確認的資料中心需求。
-- 對股價可能影響：短線中性，中期中性偏多。ADR 略低於 20 日均線約 $344。
-- 觀察重點：12 月營收（1 月上旬）、**1/14 法說會**。
+  - [中央社](https://www.cna.com.tw/news/afe/202701010115.aspx)（1/1）：台經院劉佩真認為，2–5 奈米供不應求加上海外建廠成本是漲價主因。大型雲端客戶會接受，手機晶片廠較難轉嫁。
+  - [CMoney](https://cmnews.com.tw/article/newsyoudeservetoknow-e3320cd1-058f-11f2-a4ce-b6da45bf9db4)（1/1）：台指期夜盤跌 509 點到 38,366 點，反映的是空襲前的緊張情勢。
+- 解讀：漲價有助抵銷海外廠的毛利稀釋，顯示台積電仍握有定價權。但台灣能源高度仰賴進口，戰事若影響天然氣運輸，會是額外的風險。
+- 對股價可能影響：短線偏弱，中期中性偏多。ADR 略低於 20 日均線約 $343；台北 NT$2,130 是分析師點名的多空分界。
+- 觀察重點：12 月營收（韓媒列 1/8）、**1/14 法說會**。
 
 ### ASX / ASE Technology
-- 最新消息：全年漲幅超過一倍，先進封測營收目標 2027 年再翻倍。
-- 股價：**ADR 12/31 收盤 $30.53（-0.33%）**；台北 3711 收 NT$511（-0.58%），全年漲 104%。
-- 重要新聞摘要：
-  - [鉅亨網](https://news.cnyes.com/news/id/6710386)（12/31）：先進封測 2026 年營收目標由 $37 億上修到逾 $40 億，2027 年可望翻倍。公司說產能仍無法完全滿足需求。
-  - 同一報導：先進封裝全製程營收可望由 $3 億增到逾 $10 億；共同封裝光學（CPO）2027 年可望超過 $5 億。今年資本支出 $115 億，創新高。
-- 解讀：營收目標是公司在先前法說會就提出的，這次是年終整理，不是新上修。需求不是問題，廠房與產能才是限制。
-- 對股價可能影響：短線中性，中期中性偏多。高資本支出若遇到需求放緩，折舊壓力會變大。
-- 觀察重點：12 月營收、新廠進度。
+- 最新消息：今日暫無重大更新。
+- 股價：**ADR 12/31 收盤 $30.53（-0.33%）**；台北 3711 收 NT$511（-0.58%）。1/1 休市。
+- 重要新聞摘要：沒有新消息。先前公司目標是 2027 年先進封測營收較 2026 年翻倍（[鉅亨網](https://news.cnyes.com/news/id/6710386)，12/31）。
+- 解讀：需求仍大於產能。NVIDIA 搶訂載板，也說明封裝供應鏈整體偏緊，對日月光的定價有利。
+- 對股價可能影響：短線中性，中期中性偏多。
+- 觀察重點：12 月營收、面板級封裝產線投產進度。
 
 ### Kioxia
-- 最新消息：東京股市休市，沒有新股價；NAND 報價轉弱是主要利空。
-- 股價：**12/30 東京收盤 ¥9,081（+4.09%）**，1/4 復市。
+- 最新消息：今日暫無重大更新，東京股市 1/4 復市。
+- 股價：**12/30 東京收盤 ¥9,081（+4.09%）**。
 - 重要新聞摘要：
-  - [CRYPTO TIMES](https://crypto-times.jp/news-kioxia-nand-price-forecast-cut-trendforce/)（12/31）：TrendForce 對 1Q27 NAND 合約價的預估，由 11/19 的跌 0–5% 改為跌 3–8%，約 40 天內惡化。
-  - [monoscope](https://monoscope-media.com/kioxia-stock-decline-earnings-competitors/)（背景資訊）：2027 年產能幾乎已分配完；3Q26 NAND 營收市佔 15.0%，回到第三（引述 TrendForce）。
-- 解讀：Kioxia 只做 NAND，沒有 DRAM 或 HBM 可以分散風險，對報價下跌最敏感。封關後美股記憶體股又跌了一天，復市時有補跌壓力。
-- 對股價可能影響：短線中性偏空。¥8,436 是支撐，¥9,161 是壓力。
-- 觀察重點：1/4 開盤、庫藏股進度、1/29 財報。
+  - [ビジネス＋IT](https://news.yahoo.co.jp/articles/53d4deea8f369158b972fe00d393495189074918?page=2)（近期，背景資訊）：本季營益指引約 ¥1.995 兆，與前一季幾乎持平。
+  - [CRYPTO TIMES](https://crypto-times.jp/news-nand-spot-price-bottoming-kioxia-1226/)（12/26，背景資訊）：公司 10 月底仍說 2027 年供不應求、售價看漲，與 TrendForce 的供過於求預測相反。
+- 解讀：獲利成長已經停下來，NAND 合約價又要下跌。公司與 TrendForce 的看法差距，會在 1/29 財報見真章。
+- 對股價可能影響：短線偏空。封關後累積了美股一天跌幅與戰事兩項利空，復市時可能補跌。¥8,436 是支撐。
+- 觀察重點：1/4 開盤、1/29 財報。
 
 ### Samsung Electronics
-- 最新消息：西安 NAND 廠的美國設備許可 12/31 到期，沒有看到續發消息。
-- 股價：**12/30 首爾收盤 ₩176,100（-2.76%）**，1/4 復市。
+- 最新消息：第四季營益初值預計 1/7–8 公布，市場預估約 ₩126 兆，是單季新高，但一週內被下修超過 ₩3.7 兆。
+- 股價：**12/30 首爾收盤 ₩176,100（-2.76%）**，1/4 上午 10 點開市，比平常晚一小時。
 - 重要新聞摘要：
-  - [XenoSpectrum，引述朝鮮日報](https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/)（12/31）：現有設備可繼續運轉。但若機台故障而需要受管制零件，維修可能要等許可。
-  - [電子新聞](https://en.etnews.com/20261231200006)（12/31）：美國商務部審查已到最後階段，去年也是在年底最後一刻才核准。
-  - [首爾經濟](https://en.sedaily.com/business/2026/12/21/samsung-to-overtake-sk-hynix-with-40-percent-hbm-shipment)（12/21，背景資訊）：Counterpoint 估 Samsung 2027 年 HBM 出貨市佔 40%，超過 SK hynix 的 37%。
-- 解讀：許可空窗短期不影響產出，真正受影響的是製程升級。反過來說，若 Samsung 中國 NAND 擴產被拖慢，會稍微減輕全球供給壓力。
-- 對股價可能影響：短線中性偏弱。
-- 觀察重點：約 1/8 的第四季營益初值、許可結果。
+  - [韓國經濟新聞](https://www.hankyung.com/article/202612313947i)（12/31）：市場焦點是創新高的獲利能否帶動股價反彈。
+  - [電子報 Supple，引述大信證券](https://supple.kr/news/cmyas2686e49tvxa992fb5riz)（12/31）：出口數據與初值若優於預期，可緩和「循環見頂」的疑慮。
+- 解讀：12 月出口大增支持獲利創高，但預估正在下修，代表動能減弱。西安廠的美國設備許可也還沒有續發消息。
+- 對股價可能影響：短線偏弱。韓國原油約七成來自中東，又曾高度依賴卡達氦氣，是本清單中受戰事影響最直接的一組。
+- 觀察重點：1/4 開盤、營益初值是否達到 ₩126 兆、許可結果。
 
 ### SK Hynix
-- 最新消息：無錫、大連廠許可同樣到期；HBM4E 已在 12/27 開始量產。
+- 最新消息：無錫、大連廠設備許可仍未見續發；CES 將展出 8 層 HBM4E。
 - 股價：**12/30 首爾收盤 ₩1,124,000（-2.85%）**；**ADR（SKHY）12/31 收 $115.24（-0.72%）**。
 - 重要新聞摘要：
-  - [XenoSpectrum](https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/)（12/31）：中國廠約占公司 DRAM 產量 30–35%、NAND 產量 40–45%。大連廠空置區域的新設備申請停滯，但沒有被正式駁回。
-  - [VLSI Korea](https://www.vlsi.kr/en/daily-silicon-2026-12-28-en/)（12/28）：8 層 32GB HBM4E 完成開發並量產。
-- 解讀：SK hynix 的中國產能占比高於 Samsung，許可問題對它影響較大。HBM4E 進度領先是支撐，但 Counterpoint 估它 2027 年 HBM 市佔會由 46% 降到 37%。
-- 對股價可能影響：短線偏弱。ADR 跌幅比 MU 小，首爾復市時的補跌壓力相對有限。
-- 觀察重點：許可結果、CES 展出的 16 層 HBM4、1 月下旬財報。
+  - [Asia Today](https://asiatoday.id/read/case-by-case-us-approvals-loom-as-samsung-sk-hynix-china-permits-lapse)（1/1）：未續發前，每批受管制設備與零件都要個別申請；兩家公司仍在與美國商務部協商。
+  - [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)（12/27）：8 層 32GB HBM4E 提前量產，原訂 2027 年。
+- 解讀：技術進度領先，但中國廠占比高，許可問題對它的影響大於 Samsung。
+- 對股價可能影響：短線偏弱，理由與 Samsung 相同。
+- 觀察重點：1/4 開盤、許可結果、1 月下旬財報。
 
 ## 2-A. Mag 7 科技巨頭追蹤
 
 | 公司代號 | 近期動態 | 12/31 收盤（參考值） | 解讀 |
 |---|---|---|---|
-| AAPL | 暫無重大新消息；市場仍關注記憶體漲價 | $337.33（-0.78%） | DRAM 顆粒轉跌若延續，成本壓力可望減輕 |
-| MSFT | 暫無重大新消息 | $457.31（-1.05%） | 2026 年資本支出約 $1,700 億，低於先前預期 |
-| GOOGL | 曾表示 2027 年資本支出將「顯著增加」 | $281.25（-0.28%） | TPU 擴產持續帶動 HBM 需求 |
-| AMZN | 2027 年資本支出預估分歧，$2,780–3,950 億 | $270.02（-0.67%） | 近 12 個月自由現金流為負 |
-| META | 預算仍在編列，說會繼續積極投資 | $703.13（-0.29%） | 沒有雲端業務可轉租算力，壓力較大 |
-| NVDA | 晶片流向調查、新出口法生效 | $134.85（-1.33%） | 見個股段落 |
-| TSLA | 第四季交車共識約 48.2 萬輛，近日公布 | $389.99（+0.63%） | 七檔中唯一上漲，與記憶體連動低 |
+| AAPL | 暫無重大新消息 | $337.33（-0.78%） | 若台積電漲價屬實，成本會增加，但定價能力較強 |
+| MSFT | 第三季每賺 $100 現金，投入 $68 資本支出 | $457.31（-1.05%） | 四家雲端巨頭中財務最從容 |
+| GOOGL | 傳 2027 年 AI 晶片代工產能將與 NVIDIA 相當 | $281.25（-0.28%） | 對 HBM 與台積電是利多，對 NVDA 是壓力 |
+| AMZN | 每賺 $100 現金，投入 $182 資本支出 | $270.02（-0.67%） | 已明顯靠外部資金支撐，對利率敏感 |
+| META | 每賺 $100 現金，投入 $104 資本支出 | $703.13（-0.29%） | 2027 年預算尚未公布 |
+| NVDA | 傳投資三星電機；改採保留設備所有權 | $134.85（-1.33%） | 見個股段落 |
+| TSLA | 第四季交車量預計 1/2 公布，共識 481,871 輛 | $389.99（+0.63%） | 需達 483,901 輛才會創全年新高，與記憶體連動低 |
 
-**Mag 7 共同觀察**：七檔六跌一漲，跌幅多在 1% 以內，比記憶體股輕。資金面的壓力在升高：第三季 Alphabet 自由現金流為 -$91 億、Meta -$21 億，Amazon 近 12 個月為 -$424 億。殖利率升到 5.2%，借錢蓋資料中心的成本也跟著增加。這是記憶體需求最上游的風險，1 月下旬各家給出的 2027 年資本支出指引會是關鍵。除 Oracle 外，目前沒有一家公布 2027 年具體數字。以上價格為 12/31 收盤參考值，個股當日收盤總覽以儀表板網頁為準。來源：[Luminix](https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed)、[Data Center Scope](https://datacenterscope.com/ai-infrastructure/hyperscaler-capex-2026/)、[Drive Tesla](https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus)。
+**Mag 7 共同觀察**：分析師預估 Alphabet、Amazon、Meta、Microsoft、Oracle 2027 年資本支出合計約 $1.2 兆（Visible Alpha，12/30）。但除 Oracle 外，各家都還沒有給出 2027 年具體數字。需求面目前沒有轉弱的證據，風險在資金面：Amazon、Alphabet、Meta 的資本支出都已超過營運現金流。戰事若推升利率，融資成本會跟著上升。1 月下旬的財報指引，是記憶體需求最重要的驗證點。以上價格為 12/31 收盤參考值，個股當日收盤總覽以儀表板網頁為準。來源：[FourWeekMBA](https://fourweekmba.com/amazon-alphabet-meta-microsoft-spending-per-100-dollars-operating-cash/)（1/1）、[24/7 Wall St.](https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/)（12/31）、[The Boston Report](https://thebostonreport.com/2027/01/01/tesla-q4-2026-deliveries-preview)（1/1）。
 
 ## 3. 產業共同趨勢
 
-- **Memory pricing**：12 月合約價公布，DRAM 開始分化，NAND 跌勢加快。
+- **總經與地緣政治：美以重啟對伊朗空襲**
+  - 已知事實：美東時間 1/1 傍晚，德黑蘭、庫姆、伊斯法罕等多地遭襲；伊朗已向以色列與美軍目標發射飛彈（[AP](https://www.cjme.com/2027/01/01/u-s-and-israel-launch-strikes-on-iran-trump-says/)、[華盛頓郵報](https://washingtonpost.com/world/2027/01/01/iran-us-strikes-explosions/4bcc86e6-0635-11f2-8f0a-79edf4db0f21_story.html)、[Axios](https://www.axios.com/2027/01/01/us-strikes-iran-major-combat)）。
+  - 尚未確認：傷亡、作戰會持續多久、區域能源設施是否受損。川普警告，伊朗若攻擊能源設施，美國會摧毀其能源設施（[NOWnews](https://nownews.com/news/6905467)）。
+  - 影響路徑一，利率：布蘭特原油 12/31 已漲到約 $90，10 年期殖利率 5.2%。油價再漲會推升通膨，Fed 更難停止升息。市場在 12/30 估 1 月升息機率近九成（[FinancialJuice](https://features.financialjuice.com/2026/12/30/us-futures-mixed-fed-minutes-awaited-europe-market-wrap)）。
+  - 影響路徑二，氦氣：卡達約占全球氦氣三分之一，3 月遇襲後停產。韓廠 4 月已與美國供應商簽長約（[ChemAnalyst](https://www.chemanalyst.com/NewsAndDeals/NewsDetails/samsung-and-sk-hynix-finalize-long-term-helium-supply-agreements-41751)），衝擊應小於當時。本次查不到 12 月的最新庫存。
+  - 股價前例：2 月底開戰到 3/9，Samsung 跌 20.7%、SK hynix 跌 21.4%（[Fortune](https://fortune.com/2026/03/09/iran-war-asia-markets-nikkei-kospi-shares/)）；4/1 停戰期待升高時，兩檔單日反彈 11–13%（[MarketScreener](https://www.marketscreener.com/news/samsung-sk-hynix-shares-surge-lifting-kospi-on-hopes-for-end-to-middle-east-war-ce7e51dfda89ff21)）。目前只有加密貨幣在交易，比特幣跌約 4%（[Bloomingbit](https://en.bloomingbit.io/feed/news/127854)）。
+- **Memory pricing**：1/1 沒有新報價。以下是最新可得資料。
 
-| 項目 | 前值 | 最新 | 變動 |
-|---|---|---|---|
-| DDR5 16Gb 顆粒合約價 | $51（11 月） | $46（12 月） | **-9.8%** |
-| DDR5 16Gb 顆粒現貨 | $59.43（12/1） | $47.73（12/31） | **-19.7%** |
-| DDR5 16GB 模組合約價（PC） | $280（11 月） | $280（12 月） | 持平 |
-| DDR4 8Gb 合約價 | $28（11 月） | $28（12 月） | 持平 |
-| NAND 128Gb MLC 合約價 | $28.17（11 月） | $24.25（12 月） | **-13.9%** |
-| NAND 512Gb TLC 晶圓現貨 | $18.59（10/19） | $9.24（12/21） | **-50.3%** |
+| 項目 | 最新數據 | 方向 |
+|---|---|---|
+| DDR5 16Gb 顆粒合約價 | $46（12 月） | 較 11 月 -9.8% |
+| DDR5 16GB 模組合約價 | $280（12 月） | 持平 |
+| NAND 128Gb MLC 合約價 | $24.25（12 月） | 較 11 月 -13.9% |
+| 1Q27 一般型 DRAM 合約價預估 | 季增 3–8% | 漲幅縮小（上季 10–15%） |
+| 1Q27 PC DRAM 合約價預估 | 季增 0–5% | 12/31 下修 |
+| 1Q27 NAND 合約價預估 | 季減 3–8% | 由漲轉跌 |
 
-  來源：[HWBusters](https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/)、[Sesame Disk](https://sesamedisk.com/pc-dram-prices-stall-trendforce-q1-2027-forecast)、[TrendForce 現貨](https://www.trendforce.com/price/dram/dram_spot)。合約價為 TrendForce／DRAMeXchange 資料，經韓聯社報導。
+  來源：[HWBusters](https://hwbusters.com/news/ddr5-and-nand-price-drops-december-2026/)、[B2BNN](https://www.b2bnn.com/2026/12/dram-contract-prices-1q27-nand-decline/)，皆引述 TrendForce。
 
-- **DRAM**：TrendForce 把 1Q27 **PC DRAM** 預估下修為 0–5%（[TrendForce](https://www.trendforce.com/research/download/RP261231CP)，12/31）。原因是 PC 廠庫存上升、2027 年需求下修，以及美國管制影響伺服器需求。12/29 公布的**一般型 DRAM** 預估仍是季增 3–8%，兩者範圍不同。供應商的對策是降低供貨比率，並把部分產能轉去 HBM。
-- **NAND**：1Q27 整體合約價估跌 3–8%，只有企業級 SSD 持平。12 月下旬現貨跌幅一度縮小，但成交很少。
+- **DRAM**：韓國貿易部數據顯示，DDR5 16Gb 合約價由 2025 年平均 $7.7 升到 4Q26 的 $49。這說明出口暴增主要來自漲價，不能當成出貨量成長。價格一旦走平，年增率會快速縮小（[VLSI Korea](https://www.vlsi.kr/en/korea-semiconductor-exports-december-2026-flash-en/)，1/1）。
+- **NAND**：同一份數據中，128Gb 價格由 3Q26 的 $30.4 降到 4Q26 的 $27.7，與 TrendForce 方向一致。
 - **YMTC／長江存儲與 CXMT／長鑫存儲（中國競爭變數）**：今日沒有新的公司公告，以下是最新可得資料。
-  - IPO：YMTC 擬募資人民幣 330 億元。Bloomberg 11 月報導，最快 2027 年第一季上市（[MoneyDJ](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4c1bf689-7cb2-4057-9724-114bd9a00df9)）。上一期引述的網易作者則推估在第二季。
-  - 市佔：3Q26 NAND 位元出貨 Samsung 24%、SK hynix 21%、YMTC 16%；營收市佔依序為 28%、19%、13%（[財訊](https://www.wealth.com.tw/articles/bab3d05b-4bc7-457a-aa5b-85c5d048aba7)，12/17）。
-  - 擴產：Omdia 估 YMTC 單季晶圓投入量由 1Q26 的 34.5 萬片增到 4Q27 的 66.6 萬片，屆時超過 SK hynix。第三座廠的中國設備占比已過半（同上）。
-  - CXMT：DRAM 月投片約 35 萬片，接近 Micron 的 37.5 萬片；HBM 月產能可能由 2026 年 2 萬片增到 2028 年最多 7 萬片（[科技新報](https://technews.tw/2026/12/22/chinas-memory-chip-makers-will-take-on-the-world-in-2027/)，12/22，機構估計）。
-  - 出口管制：新法給盟國設備商 150 天期限，約到 5 月底，停止對中國銷售與維修部分微影設備（[Particle](https://particle.news/story/us-chips-curbs-take-effect-as-trump-signs-longterm-ban-on-chineselinked-cars)）。
-  - 影響評估：對 **SNDK、Kioxia** 的壓力最大，因為 NAND 不需要最先進的微影設備，管制較難拖慢 YMTC。對 **MU** 的影響集中在一般型 DRAM；CXMT 移出五角大廈名單後，客戶轉單的可能性提高。Micron 也可能成為北京反制的對象，2023 年就有過前例。
-- **HBM**：Samsung 表示 2027 年 HBM 已售完，SK hynix 大部分供給也已鎖定。Counterpoint 估 2027 年出貨市佔為 Samsung 40%、SK hynix 37%、Micron 23%。供給仍緊，但競爭加劇。
-- **AI Server**：北美雲端業者持續加單，中國業者因出口管制縮減伺服器與企業級 SSD 採購，需求出現區域分化（[TrendForce](https://www.trendforce.com/research/download/RP261223FW)，12/23）。
-- **PC／Server demand**：PC 出貨疲弱、庫存明顯升高，PC 廠正在談判削減 2027 年採購量。
-- **Data center capex**：高盛估美國雲端資本支出 2026 年增 84%、2027 年增 52%、2028 年只增 13%（經 Chip Dispatch 引述）。成長放緩的時間點，正好與記憶體新產能開出重疊。
-- **晶圓代工／先進封裝**：台積電與日月光都說供不應求。中期要留意封裝產能是否超過資料中心實際需求。
-- **AI 加速器／客製化 ASIC**：高盛估 AI 加速器出貨由 2026 年 1,800 萬顆增到 2028 年 3,800 萬顆，ASIC 占出貨量 60%，GPU 仍占營收約 75%（同上）。這對 MRVL 是產業利多，對 NVDA 是市佔壓力。
-- **Semiconductor supply chain**：韓國 12/1–20 晶片出口 $392.8 億，年增 237.3%，創同期新高。12 月全月數據預定今早公布，截稿前還查不到結果；[Reuters 調查](https://whtc.com/2026/12/29/south-korea-december-exports-seen-rising-87-9-as-chip-boom-endures-reuters-poll/)預估總出口年增 87.9%。另外，美國宣布對精煉銅課 15% 關稅，紐約銅價盤中一度漲 18%，可能墊高伺服器與電路板的材料成本。
-- **總經**：10 年期殖利率 5.2%，是 1999 年以來年底收盤最高；美國初領失業金仍接近歷史低點。紐約時報報導川普考慮重啟對伊朗攻擊，推升油價，通膨壓力可能讓 Fed 更難停止升息（[FinancialJuice](https://features.financialjuice.com/2026/12/31/us-stocks-and-treasuries-fall-as-oil-surges-on-final-trading-day-of-2026-us-market-wrap/)、[ForexFactory](https://www.forexfactory.com/calendar/11-us-unemployment-claims)）。
+  - IPO：YMTC 擬募資人民幣 330 億元，仍在上交所問詢階段。Bloomberg 11 月報導最快第一季上市（[科技新報](https://technews.tw/2026/11/12/chinese-flash-memory-giant-ymtc-said-to-target-ipo-in-early-2027)）；Reuters 則報導可能延到上半年（[鉅亨網](https://news.cnyes.com/news/id/6646810)）。
+  - 市佔與擴產：3Q26 NAND 位元出貨 Samsung 24%、SK hynix 21%、YMTC 16%。Omdia 估 YMTC 單季投片到 4Q27 將超過 SK hynix（[財訊](https://www.wealth.com.tw/articles/bab3d05b-4bc7-457a-aa5b-85c5d048aba7)，12/17）。
+  - 出口管制：新法要求 90 天內把關鍵設備清單送交國會，包含所有浸潤式微影設備與受限中國廠（[Traders Agency](https://tradersagency.com/blog/chip-export-law-set-to-take-effect-january-1-2027-without-trumps-signature-tightening-china-restrictions)），並以 150 天為期要求盟國設備商配合。
+  - 影響評估：對 **SNDK、Kioxia** 壓力最大，因為 NAND 較不需要先進微影，管制難以拖慢 YMTC。對 **MU** 的影響集中在一般型 DRAM。若 3 月底的清單納入 CXMT、YMTC 工廠，會是三家的中期利多。
+- **HBM**：2027 年新價格 1 月起生效。Omdia 估供應價比 2026 年高 50–90%（[VLSI Korea](https://www.vlsi.kr/ko/daily-silicon-2026-12-30-ko/)，12/30）。HBM 漲價與一般型 DRAM 降溫同時發生，HBM 占比高的公司獲利較有支撐。
+- **AI Server**：韓國 12 月電腦類出口首次突破 $100 億，全年 $629 億、年增 358%，主要來自 AI 伺服器用企業級 SSD（[VLSI Korea](https://www.vlsi.kr/en/korea-semiconductor-exports-december-2026-flash-en/)）。
+- **PC／Server demand**：PC 庫存偏高，是 PC DRAM 預估下修主因；伺服器需求仍較強，但中國業者受管制影響縮減採購。
+- **Data center capex**：五大業者 2027 年市場預估約 $1.2 兆，公司端尚未給出數字。
+- **晶圓代工／先進封裝**：台積電傳漲價，NVIDIA 傳預付載板產能，兩件事都指向供給仍緊。
+- **AI 加速器／客製化 ASIC**：Alphabet 的代工產能若真追上 NVIDIA，ASIC 占比上升會更快，對 MRVL 是產業利多，對 NVDA 是市佔壓力。
+- **Semiconductor supply chain**：出口管制法把違規罰款上限由 $30 萬提高到 $120 萬。生效日多數媒體寫 1/1，部分寫 1/2。中國商務部 1/1 表示會在適當時候公布反制（[ANI](https://www.aninews.in/news/world/asia/china8217s-commerce-ministry-warns-of-retaliation-after-us-signs-15-year-ban-on-chinese-cars20270101104705/)）。中美休戰已延長到 7/10（[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/metals/122426-us-china-extend-their-trade-truce-by-six-months-suspending-rare-earth-restrictions)），但中方稀土暫緩措施的正式延長公告是否發布，各家說法不一（[RAWMATERIALS.net](https://rawmaterials.net/rare-earths-many-open-questions-heading-into-the-new-year/)）。
 
 ## 4. 新聞重要性分級
 
 - **高重要性**
-  - DDR5 顆粒合約價九個月來首次下跌，PC DRAM 預估再下修
-  - MU 連跌九天並跌破 11/30 收盤
-  - 美國晶片出口管制法 1/1 生效
-  - 韓廠中國設備許可到期未續
+  - 美以重啟對伊朗空襲，市場尚未反映
+  - 美國晶片出口管制法上路，中國反制待公布
+  - 韓國 12 月晶片出口創新高，但成長主要來自漲價
 - **中重要性**
-  - NAND 128Gb MLC 合約價兩個月跌 20.8%
-  - 油價漲逾 7%，10 年期殖利率升到 5.2%
-  - 新加坡 Megaspeed 案後續
-  - 美國精煉銅關稅 15%
+  - NVIDIA 保留設備所有權，可能影響營收認列
+  - NVIDIA 傳投資三星電機約 $68 億
+  - 台積電傳第一季漲價 5–10%
+  - 韓廠中國設備許可仍未續發
+  - Samsung 第四季營益預估遭下修
 - **低重要性**
-  - 日月光全年漲 104% 與 2027 年目標（先前已公布）
-  - Marvell 1/8 除息
-  - 各媒體的年終回顧與模型目標價
+  - SNDK 財報日確認（與市場預期相同）
+  - Tesla 交車量預告
+  - 各媒體年終回顧與選股文章
 
 ## 5. 需要持續追蹤的訊號（未來 1–2 週）
 
-- **1/1（五）**：出口管制法生效；韓國 12 月與全年出口；美、日、韓、台股市休市。
-- **1/2 前後**：Tesla 第四季交車量。
-- **1/4（一）**：美、日、韓、台股市開始新年度交易。MU 是否止跌、Kioxia 與韓股是否補跌。
-- **1/5**：黃仁勳 CES 演說；**1/6–9**：CES 展期，三大記憶體廠展出新品。
-- **約 1/8**：Samsung 第四季營益初值、美國就業報告、Marvell 除息。
-- **1 月上旬**：台積電與日月光 12 月營收。
-- **1/10**：中國稀土管制暫緩措施到期。
+- **1/2（六）**：Tesla 第四季交車量。
+- **1/2–3（週末）**：伊朗戰事發展、荷莫茲海峽航運、波斯灣能源設施是否受損、中國反制公告。
+- **1/4（一）**：台灣時間清晨油價與美股期貨恢復交易；日、韓、台、美股市開始新年度交易。
+- **1/5**：美國職缺數據（JOLTS）；NVIDIA 在 CES 的活動開始。
+- **1/6–9**：CES 展期，三大記憶體廠展出新品；1/6 美國 ADP 就業。
+- **1/7–8**：Samsung 營益初值；1/8 美國就業報告（預估新增 7.5 萬人）、台積電 12 月營收、Marvell 除息。
+- **1/10**：中方稀土暫緩措施的原訂到期日，觀察是否有正式延長公告。
 - **1/13**：美國 12 月通膨數據。
 - **1/14**：台積電法說會、ARM 股東會。
-- **1 月下旬**：SNDK（約 1/28）、Kioxia（1/29）、SK hynix 財報；大廠資本支出指引；Fed 會議（1/26–27）。
-- **記憶體報價**：顆粒跌價是否擴及模組與伺服器 DRAM。
-- **HBM 供應**：Samsung 市佔能否如預期上升。
-- **AI Server 訂單**：NVIDIA 取消訂單是否有第二個消息來源。
+- **1/27–29**：Fed 利率決議（1/27）、SNDK 財報（1/28）、Kioxia 財報（1/29）。
+- **記憶體報價**：DDR5 顆粒跌價是否擴及模組與伺服器 DRAM。
+- **HBM 供應**：新價格生效後，MU 本季毛利率能否改善。
+- **AI Server 訂單**：NVIDIA 客戶轉單消息是否有更多來源證實。
 - **NAND／SSD 需求**：企業級 SSD 能否守住持平。
-- **YMTC／長江存儲**：上市審議時程、第三座廠投產、市佔變化。
-- **評級／目標價**：DRAM 預估下修後，券商是否再調降 MU。
+- **大廠 capex**：1 月下旬的 2027 年指引。
+- **YMTC／長江存儲**：上市審核、市佔變化、是否列入美國設備清單。
+- **評級／目標價**：戰事後券商是否調整記憶體股預估。
 
 ## 6. 前瞻觀點與分析師綜合看法
 
 ### (a) 多面向分析法綜合
 
-1. **基本面**：獲利仍在高點。MU 的 2027 財年出貨量約 80% 已有承諾，短期數字相對有保障。弱點是合約價開始鬆動：DDR5 顆粒與 NAND 都在跌，只剩伺服器 DRAM、HBM 與企業級 SSD 撐盤。
-2. **估值面**：MU 預估本益比約 4 倍、SNDK 約 3 倍。記憶體股在獲利高峰時本益比本來就低，不等於便宜，關鍵是 2028 年獲利會掉多少。
-3. **技術面與股價位階**：MU 比收盤高點 $1,213.56 低約 44%，SNDK 比收盤高點 $291.88 低約 71%。費半收 9,339.92，跌破 20 日均線約 9,480。NVDA 是少數還守在 20 日均線的個股。
-4. **籌碼／資金面**：年底成交清淡，MU 下跌但量只略增，看不出恐慌性賣壓。1/4 資金回籠後的方向比這幾天的走勢更有參考價值。
-5. **產業循環位置**：NAND 已在下行段。DRAM 由漲勢後段走向轉折，顆粒先跌、模組與伺服器還沒跟。HBM 仍吃緊但競爭升溫。晶圓代工與先進封裝仍供不應求。
+1. **基本面**：獲利仍在高點，HBM 新價格 1 月生效，MU 短期數字有支撐。弱點是 NAND 轉跌、DRAM 漲幅縮小。韓國出口大增主要來自價格，所以對報價反轉特別敏感。
+2. **估值面**：MU 預估本益比約 4 倍、SNDK 約 3 倍。記憶體股在獲利高峰時本益比本來就低，不等於便宜。NVDA 的預估若因所有權改制下修，表面上的低本益比也會失真。
+3. **技術面與股價位階**：MU 比收盤高點 $1,213.56 低約 44%，SNDK 比 $291.88 低約 71%。兩檔都在 20 日與 50 日均線之下。費半 9,339.92，跌破 20 日均線約 9,480。
+4. **籌碼／資金面**：年底量縮，沒有恐慌性賣壓，也代表還沒有出現殺盤後的換手。避險資金可能先流出韓股與高估值科技股。
+5. **產業循環位置**：NAND 在下行段；DRAM 在漲勢後段；HBM 與先進封裝仍吃緊。戰事不改變循環位置，但若推升利率，可能提早壓縮評價。
 
 ### (b) 分析師目標價與評級綜合
 
+1/1 沒有查到新的評級調整，以下為近期彙整。
+
 | 標的 | 券商 | 評級／目標價 | 多空理由 |
 |---|---|---|---|
-| MU | 高盛 | 中立 → 買進，$1,250 → $1,100（12/3） | 跌深後是進場機會（[24/7 Wall St.](https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/)） |
-| MU | 摩根大通 | $1,540 → $1,075（12 月財報後） | 循環放緩下修（[Tickeron](https://tickeron.com/blogs/why-is-micron-technology-mu-stock-down-1-43-today-83658/)） |
-| MU | 摩根士丹利 | $1,080 → $1,000（12 月財報後） | 同上 |
-| MU | Raymond James | $1,500 → $990（12 月財報後） | 同上 |
-| MU | 富國銀行 | 加碼 → 中性，$1,400 → $860（12/17） | 獲利高峰疑慮（同上） |
-| SNDK | 富國銀行 | 中性，$163 → $100（12/17） | 擔心 2028 年毛利率（[TheStreet](https://www.thestreet.com/investing/stocks/5-star-analyst-resets-sandisk-stock-price-target)） |
-| SNDK | Susquehanna | 正向，$340 → $275（12/14） | 下修但維持看多（[Daily Political](https://www.dailypolitical.com/2026/12/31/sandisk-nasdaqsndk-stock-falls-1-3-whats-next.html)） |
-| SNDK | Cantor Fitzgerald | 加碼，$200 → $170（12/16） | 下修但維持看多（同上） |
-| TSM | 高盛 | NT$3,500、ADR $700（12/4） | 價值轉向先進封裝（[Chip Dispatch](https://chipdispatch.com/articles/tsmc-capex-headed-to-99-billion-as-packaging-becomes-bottleneck)） |
-| TSM | 摩根士丹利 | 加碼，NT$3,088（12/29） | AI 晶片供不應求（[KuCoin](https://www.kucoin.com/news/flash/morgan-stanley-report-tsmc-2027-capex-may-reach-85b-ai-chip-demand-surpasses-supply)） |
+| MU | Melius | $1,000 → $1,150（12/21 後） | 近期少數調升者 |
+| MU | 摩根士丹利 | 加碼，$1,080 → $1,000（12/18） | 庫存上升是循環尾聲訊號，但供給到 2027 年仍緊 |
+| MU | 摩根大通 | 加碼，$1,540 → $1,075（12 月） | 下修但維持看多 |
+| MU | 華泰證券 | 降至持有，$960（12/21 後） | 評級調降 |
+| MU | 富國銀行 | 加碼 → 中性，$860（12/17） | 獲利高峰疑慮 |
+| MU | Bernstein | 降至與大盤持平，$1,300 → $760（12/7） | 預期報價 6–12 個月內見頂 |
+| SNDK | 巴克萊 | 買進，$288（12/11） | 維持看多 |
+| SNDK | 摩根大通 | 買進，$281（12/10） | 維持看多 |
+| SNDK | Cantor Fitzgerald | 買進，$200 → $170（12/16） | 下修但維持看多 |
+| SNDK | 富國銀行 | 中性，$163 → $100（12/17） | 擔心毛利率下滑 |
+| NVDA | FactSet 72 位分析師 | 78% 看多，平均 $223.88 | 多方看合規改革與庫藏股，空方看自研晶片競爭 |
 
-MU 摩根大通、摩根士丹利、Raymond James 的「理由」是本報告依報導脈絡歸納，原文沒有逐一說明。
+來源：[FinanceFeeds MU](https://financefeeds.com/micron-mu-stock-680-friday-nine-day-slide-bull-760-bear-665/)、[TipRanks](https://www.tipranks.com/news/micron-stock-price-forecast-what-financial-analysts-expect-in-2027)、[oninvest](https://en.oninvest.com/article/a-top-investment-or-a-cause-for-concern-analysts-are-divided-in-their-assessments-of-micron-s-report)、[FinanceFeeds SNDK](https://financefeeds.com/sandisk-sndk-stock-102-sunday-after-solidigm-scraps-45-billion-nand-plant-bull-111-bear-94/)、[中央社 NVDA](https://www.cna.com.tw/news/afe/202701010139.aspx)；富國銀行對 MU 的調整沿用上一期整理。
 
-- **多方**：FactSet 統計 57 位分析師，91% 給 MU 買進等級，平均目標價約 $1,332（[Invezz](https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes/)）。25 位分析師對 SNDK 平均目標價約 $220（[StockAnalysis](https://stockanalysis.com/stocks/sndk/)）。
-- **空方**：Bernstein 認為記憶體價格可能在 6–12 個月內見頂。TrendForce 也預期 DRAM 合約價從 2028 年初轉跌，伺服器需求若再轉弱會提前到 2027 年底（經 HWBusters 引述）。平均目標價更新較慢，不宜直接當作上漲空間。
+- **多方**：S&P Global 調查 48 位分析師，MU 平均目標價 $1,249，中位數 $1,150。25 位分析師對 SNDK 平均約 $220。
+- **空方**：MU 目標價區間從 $361 到 $2,000，分歧極大，平均值的參考性有限。這些目標價也都在空襲之前給出。
 
 ### (c) 情境推演（未來 6–12 個月）
 
 以下價位是本報告的情境假設，不是券商目標價。
 
-- **多頭（Bull）**：1 月大廠上調資本支出、伺服器 DRAM 續漲、企業級 SSD 守穩、出口管制拖慢中國擴產。可能結果：MU 回到 $950 以上、SNDK 回到 $115 以上。
-- **基準（Base）**：PC DRAM 走平、伺服器 DRAM 小漲、NAND 溫和下跌，2027 下半年 DRAM 走平。可能結果：MU 在 $620–$860、SNDK 在 $68–$102 之間震盪。
-- **空頭（Bear）**：顆粒跌價擴及伺服器 DRAM、NAND 單季跌幅超過 10%、AI 客戶融資出問題，或油價與利率續升壓抑評價。可能結果：MU 回測 $550–$600、SNDK 跌破 $65。
+- **多頭（Bull）**：戰事數週內降溫、油價回落；大廠上調資本支出；伺服器 DRAM 續漲。可能結果：MU 回到 $950 以上、SNDK 回到 $115 以上。
+- **基準（Base）**：戰事有限、油價維持高檔；DRAM 小漲後走平、NAND 溫和下跌。可能結果：MU 在 $620–$860、SNDK 在 $68–$102 之間震盪。
+- **空頭（Bear）**：荷莫茲海峽運輸再度中斷、油價與利率同步走高、AI 客戶融資受阻，或顆粒跌價擴及伺服器 DRAM。可能結果：MU 回測 $550–$600、SNDK 跌破 $65。
 
-基準區間比上一期小幅下移（MU 原為 $640–$880、SNDK 原為 $70–$105），因為 DDR5 合約價已實際轉跌，TrendForce 也再度下修預估。多頭與空頭區間不變。
+價格區間與上一期相同，因為休市期間沒有新的股價或報價。不同的是，空頭情境的觸發機會比上一期高；等 1/4 市場實際反應後再調整區間。
 
 ### (d) 關鍵前瞻催化劑時間軸
 
-- **近期（1–2 週）**：韓國 12 月出口、CES（1/5–9）、Samsung 初值（約 1/8）、稀土措施到期（1/10）、台積電法說會（1/14）、韓廠許可結果。
-- **1–2 個月**：SNDK／SK hynix／Kioxia 財報、大廠資本支出指引、Fed 1 月會議、Marvell 股東會（2/9）、NVIDIA 與 Dell 財報（2 月下旬）。
-- **中期（3–12 個月）**：MU 財報（約 3 月下旬）、2Q27 合約價、盟國設備商期限（約 5 月底）、YMTC 上市、Micron 愛達荷新廠投產（約 2027 年中）。
+- **近期（1–2 週）**：伊朗戰事、1/4 開盤、CES（1/6–9）、Samsung 初值（1/7–8）、美國就業報告（1/8）、台積電法說會（1/14）、中國反制、韓廠許可。
+- **1–2 個月**：Fed 決議（1/27）、SNDK 與 Kioxia 財報、大廠資本支出指引、Marvell 股東會（2/9）、NVIDIA 與 Dell 財報（2 月下旬）。
+- **中期（3–12 個月）**：美國關鍵設備清單（約 3 月底）、MU 財報（約 3 月下旬）、盟國設備商期限（約 5 月底）、中美休戰到期（7/10）、YMTC 上市、2027 年中新產能開出。
 
 以上為綜合市場與分析師公開觀點及情境推演，非投資建議，個股估值偏高請自行評估風險。
 
 ## 7. 結論
 
-今天最重要的變化是記憶體報價的疑慮有了數字：DDR5 顆粒 12 月合約價跌 9.8%，是九個月來首次下跌，TrendForce 也把 1Q27 PC DRAM 預估下修到 0–5%。MU 收 $680.03（-2.61%），連跌九天，是 2015 年以來最長；SNDK 收 $83.77（-2.08%），逼近 12 月低點。不過伺服器 DRAM、HBM 與企業級 SSD 還沒有轉跌，現在判定 DRAM 全面反轉太早。短線最值得關注 1/4 開盤時 MU 能否守住 $665、SNDK 能否守住 $82。主要風險是出口管制法生效後的中國反制、韓廠許可空窗，以及油價與殖利率同步上升。
+今天最重要的變化不在記憶體產業本身，而是美國與以色列在休市期間重啟對伊朗空襲，週一開盤前市場都無法反映。MU 最後收盤 $680.03（-2.61%、連跌九天），SNDK $83.77（-2.08%），兩檔都是帶著跌勢進入這個事件。基本面訊號好壞參半：韓國 12 月晶片出口創新高、HBM 新價格生效是支撐，但出口成長主要來自漲價，而 NAND 與 DDR5 顆粒已經轉跌。短線最值得關注的是週一韓股開盤，以及 MU 能否守住 $665、SNDK 能否守住 $82。主要風險是油價推升利率、中國反制，以及荷莫茲海峽運輸再度受阻。
 
 ### 來源連結
 
-- **記憶體報價**：[TrendForce 12 月合約價](https://www.trendforce.com/research/download/RP261231CP)｜[TrendForce 1Q27 預估](https://www.trendforce.com/presscenter/news/20261229-13376.html)｜[TrendForce DRAM 現貨](https://www.trendforce.com/price/dram/dram_spot)｜[TrendForce NAND 市況](https://www.trendforce.com/research/download/RP261223LV)｜[Arab Hardware](https://arabhardware.net/en/news/dram-contract-prices-december)
-- **大盤／總經**：[FinancialJuice](https://features.financialjuice.com/2026/12/31/us-stocks-and-treasuries-fall-as-oil-surges-on-final-trading-day-of-2026-us-market-wrap/)｜[美聯社／Yahoo 指數收盤](https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html)｜[TheStreet Pro](https://pro.thestreet.com/stock-market-today/2026-12-31)｜[Nasdaq.com](https://www.nasdaq.com/articles/stocks-settle-lower-crude-oil-surges-iran-war-fears)｜[ForexFactory](https://www.forexfactory.com/calendar/11-us-unemployment-claims)
-- **MU**：[Yahoo Finance](https://finance.yahoo.com/quote/MU/)｜[StockAnalysis 歷史股價](https://stockanalysis.com/stocks/mu/history/)｜[TipRanks](https://www.tipranks.com/news/micron-stock-mu-is-on-track-for-its-longest-losing-streak-of-2026-despite-record-ai-earnings)｜[Invezz](https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes/)
-- **SNDK**：[StockAnalysis 歷史股價](https://stockanalysis.com/stocks/sndk/history/)｜[MarketBeat](https://www.marketbeat.com/instant-alerts/price-sandisk-nasdaq-sndk-stock-falls-21-heres-why-2026-12-31/)｜[TipRanks](https://www.tipranks.com/news/sandisk-stock-sndk-surges-188-who-owns-it-heading-into-2027)
-- **DELL／ARM／MRVL／NVDA**：[Zacks DELL](https://www.zacks.com/stock/news/3053497/why-dell-technologies-dell-is-a-top-momentum-stock-for-the-long-term)｜[StockAnalysis ARM](https://stockanalysis.com/stocks/arm/history/)｜[BigGo MRVL](https://finance.biggo.com/news/8af10ae5-80ce-4f8d-aefe-c183b58feb6d)｜[Motley Fool NVDA](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/)｜[NBC Megaspeed](https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693)
-- **TSM／ASX**：[Yahoo 股市 2330](https://tw.stock.yahoo.com/quote/2330.TW/technical-analysis)｜[ETtoday 封關市值](https://finance.ettoday.net/news/3297941)｜[鉅亨網 3711](https://news.cnyes.com/news/id/6710386)
-- **Kioxia**：[Yahoo Finance 日本](https://finance.yahoo.co.jp/quote/285A.T)｜[CRYPTO TIMES](https://crypto-times.jp/news-kioxia-nand-price-forecast-cut-trendforce/)
-- **Samsung／SK hynix**：[電子新聞](https://en.etnews.com/20261231200006)｜[XenoSpectrum](https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/)｜[Matrix News KOSPI 展望](https://web.matrixnews.in/news/nnqjied4b53d2/south-koreas-kospi-faces-early-2027-test-from-chip-outlook-and-us-china-tensions)｜[21 財經 CES](https://m.21jingji.com/article/20261209/herald/e1f3f325c2b65d52c210b12d54797632.html)
-- **出口管制／YMTC／CXMT**：[風傳媒（引述 Bloomberg）](https://world.storm.mg/articles/1196227)｜[Tech Times](https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm)｜[財訊](https://www.wealth.com.tw/articles/bab3d05b-4bc7-457a-aa5b-85c5d048aba7)｜[科技新報](https://technews.tw/2026/12/22/chinas-memory-chip-makers-will-take-on-the-world-in-2027/)
+- **伊朗戰事**：[AP](https://www.cjme.com/2027/01/01/u-s-and-israel-launch-strikes-on-iran-trump-says/)｜[華盛頓郵報](https://washingtonpost.com/world/2027/01/01/iran-us-strikes-explosions/4bcc86e6-0635-11f2-8f0a-79edf4db0f21_story.html)｜[Axios](https://www.axios.com/2027/01/01/us-strikes-iran-major-combat)｜[The Hill](https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/amp/)｜[中央社](https://www.cna.com.tw/news/aopl/202701020015.aspx)｜[The Company Chronicle](https://thecompanychronicle.com/story/us-strikes-iran-resume-war-khamenei-targeted-oil-markets-closed-january-1-2027)
+- **總經**：[FinancialJuice 12/31](https://features.financialjuice.com/2026/12/31/oil-surges-stocks-retreat-europe-market-wrap)｜[ForexFactory 就業報告](https://www.forexfactory.com/calendar/66-us-non-farm-employment-change)｜[ForexFactory Fed](https://www.forexfactory.com/calendar/4-us-fomc-statement)
+- **韓國出口**：[首爾經濟](https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom)｜[VLSI Korea](https://www.vlsi.kr/en/korea-semiconductor-exports-december-2026-flash-en/)
+- **MU**：[Yahoo Finance](https://finance.yahoo.com/quote/MU/)｜[StockAnalysis 歷史股價](https://stockanalysis.com/stocks/mu/history/)｜[Motley Fool](https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-are-cooling-does-that-make-micron-a-sell/)
+- **SNDK**：[Yahoo Finance](https://finance.yahoo.com/quote/SNDK/)｜[StockAnalysis 歷史股價](https://stockanalysis.com/stocks/sndk/history/)｜[SanDisk 新聞稿](https://investor.sandisk.com/news-events/news-releases)
+- **DELL／ARM／MRVL／NVDA**：[HK MoneyClub](https://www.hkmoneyclub.com/en/2027/01/01/dell-is-the-best-performing-ai-server-stock-in-2026-can-it-continue-to-lead-in-2027/)｜[StockAnalysis ARM](https://stockanalysis.com/stocks/arm/history/)｜[Zacks MRVL](https://www.zacks.com/stock/news/3053791/is-trending-stock-marvell-technology-inc-mrvl-a-buy-now)｜[中央社 NVDA](https://www.cna.com.tw/news/afe/202701010139.aspx)
+- **TSM／ASX**：[中央社](https://www.cna.com.tw/news/afe/202701010115.aspx)｜[科技新報](https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure)｜[鉅亨網 3711](https://news.cnyes.com/news/id/6710386)
+- **Kioxia**：[ビジネス＋IT](https://news.yahoo.co.jp/articles/53d4deea8f369158b972fe00d393495189074918?page=2)｜[Yahoo Finance 日本](https://finance.yahoo.co.jp/quote/285A.T)
+- **Samsung／SK hynix**：[韓國經濟新聞](https://www.hankyung.com/article/202612313947i)｜[XenoSpectrum](https://xenospectrum.com/en/samsung-sk-hynix-china-fab-license/)｜[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)
+- **出口管制／YMTC／CXMT**：[pomegra](https://pomegra.io/news/export-controls-modernization-act-takes-effect-in-2027)｜[世界日報](https://www.worldjournal.com/wj/story/124277/9975025)｜[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/metals/122426-us-china-extend-their-trade-truce-by-six-months-suspending-rare-earth-restrictions)｜[財訊](https://www.wealth.com.tw/articles/bab3d05b-4bc7-457a-aa5b-85c5d048aba7)
